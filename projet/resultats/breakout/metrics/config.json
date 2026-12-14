@@ -1,0 +1,21 @@
+{
+  "gamma": 0.99,
+  "epsilon_max": 1.0,
+  "epsilon_min": 0.1,
+  "epsilon_random_frames": 50000,
+  "epsilon_greedy_frames": 1000000,
+  "batch_size": 32,
+  "learning_rate": 0.00025,
+  "max_memory_length": 50000,
+  "update_after_actions": 4,
+  "update_target_network": 10000,
+  "max_steps_per_episode": 10000,
+  "max_episodes": 500,
+  "clip_rewards": true,
+  "validation_every": 50,
+  "validation_episodes": 3,
+  "checkpoint_every": 100,
+  "eval_epsilon": 0.05,
+  "gif_max_frames": 1000,
+  "seed": 42
+}
